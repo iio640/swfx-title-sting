@@ -1,0 +1,18 @@
+{
+  "name": "swfx-title-sting",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts TitleSting out/swfx-title-sting.mp4 --codec=h264 --crf=18",
+    "still": "remotion still src/index.ts TitleSting out/preview.png --frame=180"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.546",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.546"
+  },
+  "description": "12 second Remotion title sting for SWFX: starfield, logo reveal, chrome type",
+  "license": "MIT"
+}
